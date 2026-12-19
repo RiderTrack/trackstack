@@ -28,6 +28,7 @@ export interface EstadoMotor {
   balance: number
   aleatorio: boolean
   repetir: ModoRepetir
+  kbps: number
   khz: number
   error: string | null
 }
@@ -99,6 +100,7 @@ class MotorAudio {
       balance: this.nodoBalance ? Math.round(this.nodoBalance.pan.value * 100) : 0,
       aleatorio: this.aleatorio,
       repetir: this.repetir,
+      kbps: this.meta?.kbps ?? 0,
       khz: this.ctx ? Math.round(this.ctx.sampleRate / 1000) : 0,
       error: this.error,
     }
