@@ -1,8 +1,8 @@
 # 🎵 WinTrack
 
-**El reproductor estilo Winamp de la familia Track** — la rama `wintrack` convierte el esqueleto TrackStack en una app completa de música: motor de audio real (Web Audio), ecualizador de 10 bandas, visualizador, biblioteca propia con descargas de internet e historias por capítulos. El esqueleto sigue vivo en `main` — desde acá `npm run fork -- …` clona la próxima app de la familia.
+**El reproductor estilo Winamp de la familia Track** — la rama `wintrack` convierte el esqueleto TrackStack en una app completa de música: motor de audio real (Web Audio), ecualizador de 10 bandas, visualizador, biblioteca propia con descargas de internet e historias por capítulos. Nacida del esqueleto **TrackStack**: `npm run fork -- …` sigue disponible en el repo para clonar la próxima app de la familia.
 
-> Diseñada para dialogar con **musictrack**: los paquetes `.wintrack.json` entran y salen con el audio embebido — ver [`docs/PAQUETE-MUSICTRACK.md`](docs/PAQUETE-MUSICTRACK.md).
+> Diseñada para dialogar con **musictrack**: los paquetes `.wintrack.json` entran y salen con el audio embebido — ver [`PAQUETE-MUSICTRACK.md`](PAQUETE-MUSICTRACK.md).
 
 ## 🤔 ¿Qué tiene?
 
@@ -51,7 +51,11 @@ npm run build    # vite build → dist/
 
 ## 🔄 CI
 
-La del esqueleto sigue sirviendo: push a `main` → `build-apk.yml` arma el APK firmado (artifact **TrackStack-APK**) y publica la web en `docs/` (GitHub Pages). Secrets: `KEYSTORE_BASE64` y `GOOGLE_SERVICES_JSON` — ver el README de `main`.
+Push a `main` → `build-apk.yml`:
+
+- APK **firmado con la clave estable** (`signing/`) → **link directo siempre vigente**: [releases/latest/download/WinTrack.apk](https://github.com/RiderTrack/trackstack/releases/latest/download/WinTrack.apk). Cada build instala encima de la APK anterior, sin desinstalar.
+- También artifact **WinTrack-APK** (descarga con login GitHub) y la web en `docs/` (GitHub Pages).
+- Secret opcional `KEYSTORE_BASE64` (si existe, tiene prioridad sobre `signing/`) y `GOOGLE_SERVICES_JSON` para Firebase.
 
 ## ⚠️ Limitaciones conocidas
 
@@ -73,7 +77,7 @@ La del esqueleto sigue sirviendo: push a `main` → `build-apk.yml` arma el APK 
 - 🪙 [WalletTrack v2](https://github.com/RiderTrack/wallettrack-v2) — finanzas personales
 - 💪 [FitTrack v2](https://github.com/RiderTrack/fittrack-v2) — entrenamiento + salud
 - 🌿 [PlantTrack v2](https://github.com/RiderTrack/planttrack-v2) — jardín con IA
-- 🧱 [TrackStack](https://github.com/RiderTrack/trackstack) — el esqueleto (rama `main`)
+- 🧱 [TrackStack](https://github.com/RiderTrack/trackstack) — el esqueleto del que nació WinTrack
 
 ---
 
