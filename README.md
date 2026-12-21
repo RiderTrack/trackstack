@@ -1,6 +1,6 @@
 # 🧱 TrackStack
 
-**El esqueleto de la familia Track** — cualquier app futura nace de acá: base modular, CI con APK firmado, temas, sesión, sync, IA y notificaciones ya resueltas. De las apps que ya andan (RiderTrack · WalletTrack · FitTrack · PlantTrack) para todas las que vienen.
+**El esqueleto de la familia Track** — cualquier app futura nace de acá: base modular, CI con APK firmado, temas, sesión, sync, IA y notificaciones ya resueltas. De las apps que ya andan (RiderTrack · WalletTrack · FitTrack · PlantTrack · WinTrack) para todas las que vienen.
 
 ## 🤔 ¿Qué es?
 
@@ -144,6 +144,7 @@ service cloud.firestore {
 - 🪙 [WalletTrack v2](https://github.com/RiderTrack/wallettrack-v2) — finanzas personales
 - 💪 [FitTrack v2](https://github.com/RiderTrack/fittrack-v2) — entrenamiento + salud
 - 🌿 [PlantTrack v2](https://github.com/RiderTrack/planttrack-v2) — jardín con IA
+- 🎵 [WinTrack](https://github.com/RiderTrack/wintrack) — reproductor estilo Winamp (la primera app nacida de este esqueleto, dic 2026 — ya con repo propio)
 
 ---
 
